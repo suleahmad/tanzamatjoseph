@@ -18,7 +18,7 @@ export const Home = ({ searchQuery }: { searchQuery: string }) => {
     <div>
       <section className="hero">
         <div className="container">
-          <h1 className="animate-fade-in">Karibu kwenye Onlintanazart</h1>
+          <h1 className="animate-fade-in">Karibu kwenye Online Selling</h1>
           <p className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
             Nunua magari, pikipiki, simu na vifaa vya ujenzi kwa bei nafuu na uhakika.
           </p>

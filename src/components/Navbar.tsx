@@ -15,7 +15,7 @@ export const Navbar = ({ onSearch }: { onSearch: (query: string) => void }) => {
     <nav className="navbar">
       <div className="container">
         <Link to="/" className="logo">
-          Onlintanazart
+          Online Selling
         </Link>
         
         <div className="search-container">
